@@ -21,13 +21,13 @@ client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 # =======================
 # CONFIG
 # =======================
-INPUT_SAV = "db/Hamm_2025_18_03_09_27-p3-recortada.sav"
-OUTPUT_SAV = "Hammp3yP4_conV-p3_codificado.sav"
+INPUT_SAV = "db/Hamm-200.sav"
 BOOK_JSON = "db/codigos.json"
 ROOT_NAME = "OPINIONES POSITIVAS (SUPER-NETO)"
 TARGET_VAR = "p3"
 NUM_VARS = 12
-LLM_MODEL = "gpt-5"
+LLM_MODEL = "gpt-4o"
+OUTPUT_SAV = f"Hammp3yP4_conV-p3_codificado-{LLM_MODEL}-200.sav"
 BATCH_SIZE = 200
 
 OUT_DIR = "out"
